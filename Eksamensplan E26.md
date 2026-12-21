@@ -1,29 +1,33 @@
 # Uge 52
 ### Mandag
-- [ ] 1-2
+- [ ] RPM 1-2
 ### Tirsdag
-- [ ] 3-5
+- [ ] RPM 3-5
 ### Onsdag
-- [ ] 6-8
+- [ ] RPM 6-8
 ### Torsdag
-- [ ] 9-11
+- [ ] RPM 9-11
 - [ ] Jul!!!
 ### Fredag
+- [ ] Ideelt opgaveregning / sneak KEO ind her
 ### Lørdag
+- [ ] Ideelt opgaveregning / sneak KEO ind her
 ### Søndag
-
+- [ ] Ideelt opgaveregning / sneak KEO ind her
 # Uge 53
 ### Mandag
+- [ ] Ideelt start hydraulik tideligt / sneak KEO ind her
 ### Tirsdag
+- [ ] Ideelt start hydraulik tideligt / sneak KEO ind her
 ### Onsdag
-- [ ] 1-3
+- [ ] Hydraulik 1-3
 ### Torsdag
-- [ ] 4-6
+- [ ] Hydraulik 4-6
 - [ ] Nytår!!!
 ### Fredag
-- [ ] Kursusgang 7-9
+- [ ] Hydraulik 7-9
 ### Lørdag
-- [ ] Kursusgang 10-11
+- [ ] Hydraulik 10-11
 ### Søndag
 - [ ] Opgaveregning Hydraulik
 
@@ -39,6 +43,7 @@
 ### Fredag
 - [ ] **Reaktor- og procesmodellering eksamen skriftlig**
 ### Lørdag
+- [ ] KEO 
 ### Søndag
 
 # Uge 2
