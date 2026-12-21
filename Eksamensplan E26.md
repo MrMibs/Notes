@@ -1,6 +1,6 @@
 # Uge 52
 ### Mandag
-- [ ] RPM 1-2
+- [x] RPM 1-2
 ### Tirsdag
 - [ ] RPM 3-5
 ### Onsdag
@@ -9,7 +9,7 @@
 - [ ] RPM 9-11
 - [ ] Jul!!!
 ### Fredag
-- [ ] Ideelt opgaveregning / sneak KEO ind her
+- [ ] Ideelt opgaveregning / sneak KEO ind her. Evt. kig på levenspiel plots
 ### Lørdag
 - [ ] Ideelt opgaveregning / sneak KEO ind her
 ### Søndag
