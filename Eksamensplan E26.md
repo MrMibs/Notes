@@ -5,6 +5,8 @@
 ### Torsdag
 - [ ] Jul!!!
 ### Fredag
+### Lørdag
+### Søndag
 
 # Uge 53
 ### Mandag
@@ -13,22 +15,34 @@
 ### Torsdag
 - [ ] Nytår!!!
 ### Fredag
+### Lørdag
+### Søndag
+- [ ] Opgaveregning Hydraulik
 
 # Uge 1
 ### Mandag
+- [ ] Opgaveregning Hydraulik
 ### Tirsdag
-- [ ] Hydraulik og stoftransport eksamen
+- [ ] **Hydraulik og stoftransport eksamen skriftlig**
 ### Onsdag
+- [ ] Opgaveregning RPM
 ### Torsdag
+- [ ] Opgaveregning RPM
 ### Fredag
-- [ ] Reaktor- og procesmodellering eksamen
+- [ ] **Reaktor- og procesmodellering eksamen skriftlig**
+### Lørdag
+### Søndag
+
 # Uge 2
 ### Mandag
 ### Tirsdag
 ### Onsdag
 ### Torsdag
-- [ ] Kemiske enhedsoperationer eksamen
+- [ ] **Kemiske enhedsoperationer eksamen skriftlig**
 ### Fredag
+### Lørdag
+### Søndag
+
 
 # Uge 3
 ### Mandag
@@ -36,7 +50,10 @@
 ### Onsdag
 ### Torsdag
 ### Fredag
+### Lørdag
+### Søndag
+
 
 # Uge 4
 ### Mandag
-- [ ] Projekteksamen
+- [ ] **Projekteksamen**
