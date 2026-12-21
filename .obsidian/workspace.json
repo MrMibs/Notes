@@ -20,36 +20,52 @@
             }
           },
           {
-            "id": "ef0131676f8415de",
+            "id": "9881014df0ab22ac",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/RPM/Forlæsning 1.md",
+                "file": "Tasks/Eksamensplan F26.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Forlæsning 1"
+              "title": "Eksamensplan F26"
             }
           },
           {
-            "id": "148531635f3ef6cc",
+            "id": "28b520034745db7e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/KEO/Lecture 11 - Membraner.md",
+                "file": "Eksamensplan E26.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "Lecture 11 - Membraner"
+              "title": "Eksamensplan E26"
+            }
+          },
+          {
+            "id": "4073c33f91b01fc1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Links/RPM/Balanceligning.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Balanceligning"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -124,6 +140,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Eksamensplan E26.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -222,8 +239,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "f2c075713717dd49",
+  "active": "28b520034745db7e",
   "lastOpenFiles": [
+    "Tasks/Eksamensplan F26.md",
+    "Eksamensplan E26.md",
+    "Links/RPM/Balanceligning.md",
     "Notes/RPM/Forlæsning 1.md",
     "Møde 7.md",
     "Pasted image 20261028102010.png",
@@ -257,9 +277,6 @@
     "Links/KEO/Van der waal krafter.md",
     "Links/KEO/Avogadros tal, NA.md",
     "Links/KEO/Debye-Hückel parameter, κ.md",
-    "Links/KEO/Elektrostatisk kraft.md",
-    "Links/KEO/elementarladning, e.md",
-    "elementarladning.md",
     "Attachments/KEO",
     "Links/KEO",
     "Notes/KEO",
