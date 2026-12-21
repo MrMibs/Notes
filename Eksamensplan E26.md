@@ -14,6 +14,7 @@
 - [ ] Ideelt opgaveregning / sneak KEO ind her
 ### Søndag
 - [ ] Ideelt opgaveregning / sneak KEO ind her
+
 # Uge 53
 ### Mandag
 - [ ] Ideelt start hydraulik tideligt / sneak KEO ind her
@@ -43,29 +44,45 @@
 ### Fredag
 - [ ] **Reaktor- og procesmodellering eksamen skriftlig**
 ### Lørdag
-- [ ] KEO 
+- [ ] KEO 1-4 
 ### Søndag
+- [ ] KEO 5-8
 
 # Uge 2
 ### Mandag
+- [ ] KEO 9-11
 ### Tirsdag
+- [ ] Det jeg er bagud :'(
+- [ ] Ideelt Opgaveregning
 ### Onsdag
+- [ ] Opgaveregning
 ### Torsdag
 - [ ] **Kemiske enhedsoperationer eksamen skriftlig**
 ### Fredag
+- Fri
 ### Lørdag
+- [ ] Læs projekt + Forstå teori + noter s. 1-25
 ### Søndag
+- [ ] Læs projekt + Forstå teori + noter s. 25-50
+
 
 
 # Uge 3
 ### Mandag
+- [ ] Læs projekt + Forstå teori + noter s. 50-75
 ### Tirsdag
+- [ ] Læs projekt + Forstå teori + noter s. 75-77+manglende
 ### Onsdag
+- [ ] Fordel emner
+- [ ] Oplæg
 ### Torsdag
+- [ ] Hvadend der mangler
 ### Fredag
+- [ ] Øv online
 ### Lørdag
+- [ ] Mødes og øv
 ### Søndag
-
+- [ ] Hvadend der mangler
 
 # Uge 4
 ### Mandag
