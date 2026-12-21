@@ -1,8 +1,12 @@
 # Uge 52
 ### Mandag
+- [ ] 1-2
 ### Tirsdag
+- [ ] 3-5
 ### Onsdag
+- [ ] 6-8
 ### Torsdag
+- [ ] 9-11
 - [ ] Jul!!!
 ### Fredag
 ### Lørdag
@@ -12,10 +16,14 @@
 ### Mandag
 ### Tirsdag
 ### Onsdag
+- [ ] 1-3
 ### Torsdag
+- [ ] 4-6
 - [ ] Nytår!!!
 ### Fredag
+- [ ] Kursusgang 7-9
 ### Lørdag
+- [ ] Kursusgang 10-11
 ### Søndag
 - [ ] Opgaveregning Hydraulik
 
