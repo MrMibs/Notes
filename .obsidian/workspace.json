@@ -34,8 +34,7 @@
               "title": "Eksamensplan E26"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -110,7 +109,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Eksamensplan E26.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -209,7 +207,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "28b520034745db7e",
+  "active": "f2c075713717dd49",
   "lastOpenFiles": [
     "Eksamensplan E26.md",
     "Tasks/Eksamensplan F26.md",
