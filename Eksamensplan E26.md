@@ -64,9 +64,8 @@
 - [ ] Læs projekt + Forstå teori + noter s. 1-25
 ### Søndag
 - [ ] Læs projekt + Forstå teori + noter s. 25-50
-
-
-
+.
+.
 # Uge 3
 ### Mandag
 - [ ] Læs projekt + Forstå teori + noter s. 50-75
