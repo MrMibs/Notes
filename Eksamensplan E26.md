@@ -9,7 +9,7 @@
 - [ ] RPM 9-11
 - [ ] Jul!!!
 ### Fredag
-- [ ] Ideelt opgaveregning / sneak KEO ind her. Evt. kig på levenspiel plots
+- [ ] Ideelt opgaveregning / sneak KEO ind her. Evt. kig på levenspiel plots / læs moodle noter
 ### Lørdag
 - [ ] Ideelt opgaveregning / sneak KEO ind her
 ### Søndag
