@@ -2,14 +2,14 @@
 ### Mandag
 - [x] RPM 1-2
 ### Tirsdag
-- [ ] RPM 3-5
+- [x] RPM 3-4
 ### Onsdag
-- [ ] RPM 6-8
+- [ ] RPM 5-6
 ### Torsdag
-- [ ] RPM 9-11
+- [ ] RPM 7-8
 - [ ] Jul!!!
 ### Fredag
-- [ ] Ideelt opgaveregning / sneak KEO ind her. Evt. kig på levenspiel plots / læs moodle noter
+- [ ] 9-11 Ideelt opgaveregning / sneak KEO ind her. Evt. kig på levenspiel plots / læs moodle noter
 ### Lørdag
 - [ ] Ideelt opgaveregning / sneak KEO ind her
 ### Søndag
