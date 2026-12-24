@@ -29,7 +29,9 @@
                 "file": "Eksamensplan E26.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": false
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",

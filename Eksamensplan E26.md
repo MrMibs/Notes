@@ -4,7 +4,7 @@
 ### Tirsdag
 - [x] RPM 3-4
 ### Onsdag
-- [ ] RPM 5-6
+- [x] RPM 5-6
 ### Torsdag
 - [ ] RPM 7-8
 - [ ] Jul!!!
