@@ -6,7 +6,7 @@
 ### Onsdag
 - [x] RPM 5-6
 ### Torsdag
-- [ ] RPM 7-8
+- [x] RPM 7-8
 - [ ] Jul!!!
 ### Fredag
 - [ ] 9-11 Ideelt opgaveregning / sneak KEO ind her. Evt. kig på levenspiel plots / læs moodle noter
