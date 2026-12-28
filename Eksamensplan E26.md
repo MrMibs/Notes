@@ -13,7 +13,7 @@
 ### Lørdag
 - [x] 11 + læsning + opgaveregning Ideelt opgaveregning / sneak KEO ind her
 ### Søndag
-- [ ] Ideelt opgaveregning / sneak KEO ind her
+- [x] Ideelt opgaveregning / sneak KEO ind her
 
 # Uge 53
 ### Mandag
