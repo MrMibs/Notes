@@ -17,16 +17,16 @@
 
 # Uge 53
 ### Mandag
-- [ ] Ideelt start hydraulik tideligt / sneak KEO ind her
+- [x] Ideelt start hydraulik tideligt / sneak KEO ind her
 ### Tirsdag
-- [ ] Ideelt start hydraulik tideligt / sneak KEO ind her
-### Onsdag
 - [ ] Hydraulik 1-3
+### Onsdag
+- [ ] Hydraulik 4-5
 ### Torsdag
-- [ ] Hydraulik 4-6
+- [ ] Hydraulik 6-7
 - [ ] Nytår!!!
 ### Fredag
-- [ ] Hydraulik 7-9
+- [ ] Hydraulik 8-9
 ### Lørdag
 - [ ] Hydraulik 10-11
 ### Søndag
