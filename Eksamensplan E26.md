@@ -19,18 +19,18 @@
 ### Mandag
 - [x] Ideelt start hydraulik tideligt / sneak KEO ind her
 ### Tirsdag
-- [ ] Hydraulik 1-3
+- [ ] Hydraulik 1-2
 ### Onsdag
-- [ ] Hydraulik 4-5
+- [ ] Hydraulik 3-4
 ### Torsdag
-- [ ] Hydraulik 6-7
+- [ ] Hydraulik 5-6
 - [ ] Nytår!!!
 ### Fredag
-- [ ] Hydraulik 8-9
+- [ ] Hydraulik 7-8
 ### Lørdag
-- [ ] Hydraulik 10-11
+- [ ] Hydraulik 9-10
 ### Søndag
-- [ ] Opgaveregning Hydraulik
+- [ ] 11+Opgaveregning Hydraulik (angrebspunkt fra 1)
 
 # Uge 1
 ### Mandag
