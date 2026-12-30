@@ -37,9 +37,26 @@
               "icon": "lucide-file",
               "title": "Eksamensplan E26"
             }
+          },
+          {
+            "id": "5549fedef319297f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Notes/Hydraulik/Lecture 2 - Strømningslærens grundbegreber.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Lecture 2 - Strømningslærens grundbegreber"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -114,7 +131,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Eksamensplan E26.md",
+                "file": "Notes/Hydraulik/Lecture 2 - Strømningslærens grundbegreber.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -213,7 +230,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "28b520034745db7e",
+  "active": "5549fedef319297f",
   "lastOpenFiles": [
     "Eksamensplan E26.md",
     "Tasks/Eksamensplan F26.md",
