@@ -39,12 +39,12 @@
             }
           },
           {
-            "id": "5549fedef319297f",
+            "id": "dd45ffc94044527c",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Hydraulik/Lecture 2 - Strømningslærens grundbegreber.md",
+                "file": "Notes/Hydraulik/Lecture 3 - Energiligningen.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -52,7 +52,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Lecture 2 - Strømningslærens grundbegreber"
+              "title": "Lecture 3 - Energiligningen"
             }
           }
         ],
@@ -131,7 +131,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Notes/Hydraulik/Lecture 2 - Strømningslærens grundbegreber.md",
+                "file": "Notes/Hydraulik/Lecture 3 - Energiligningen.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -230,9 +230,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "5549fedef319297f",
+  "active": "dd45ffc94044527c",
   "lastOpenFiles": [
     "Eksamensplan E26.md",
+    "Notes/Hydraulik/Lecture 2 - Strømningslærens grundbegreber.md",
     "Tasks/Eksamensplan F26.md",
     "Hydraulik Eksamen.md",
     "Links/RPM/Balanceligning.md",
@@ -267,7 +268,6 @@
     "Links/Hydraulik/Computational Flow Dynamics CFD.md",
     "MOCs/Data science MOC.md",
     "Links/KEO/Van der waal krafter.md",
-    "Links/KEO/Avogadros tal, NA.md",
     "Attachments/KEO",
     "Links/KEO",
     "Notes/KEO",
