@@ -19,7 +19,7 @@
 ### Mandag
 - [x] Ideelt start hydraulik tideligt / sneak KEO ind her
 ### Tirsdag
-- [ ] Hydraulik 1
+- [x] Hydraulik 1
 ### Onsdag
 - [ ] Hydraulik 2-4
 ### Torsdag
