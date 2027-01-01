@@ -26,9 +26,9 @@
 - [x] Hydraulik 5-6
 - [x] Nytår!!!
 ### Fredag
-- [ ] Hydraulik 7-8
+- [ ] Hydraulik 7
 ### Lørdag
-- [ ] Hydraulik 9-10
+- [ ] Hydraulik 8-10
 ### Søndag
 - [ ] 11+Opgaveregning Hydraulik (angrebspunkt fra 1)
 
