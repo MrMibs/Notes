@@ -21,10 +21,10 @@
 ### Tirsdag
 - [x] Hydraulik 1
 ### Onsdag
-- [ ] Hydraulik 2-4
+- [x] Hydraulik 2-4
 ### Torsdag
-- [ ] Hydraulik 5-6
-- [ ] Nytår!!!
+- [x] Hydraulik 5-6
+- [x] Nytår!!!
 ### Fredag
 - [ ] Hydraulik 7-8
 ### Lørdag
