@@ -56,7 +56,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -131,7 +131,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Notes/Hydraulik/Lecture 5 - Stoftransportmodel.md",
+                "file": "Eksamensplan E26.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -230,11 +230,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "923e343b777aa8f1",
+  "active": "28b520034745db7e",
   "lastOpenFiles": [
+    "Notes/Hydraulik/Lecture 5 - Stoftransportmodel.md",
     "Eksamensplan E26.md",
     "Links/Hydraulik/Chatsvar der forklare det godt.md",
-    "Notes/Hydraulik/Lecture 5 - Stoftransportmodel.md",
     "Notes/Hydraulik/Lecture 3 - Energiligningen.md",
     "Notes/Hydraulik/Lecture 2 - Strømningslærens grundbegreber.md",
     "Tasks/Eksamensplan F26.md",
